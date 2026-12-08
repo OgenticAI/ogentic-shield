@@ -4,9 +4,9 @@
 manifest_version: 1
 factory_source: "https://github.com/OgenticAI/agent-factory"
 
-synced_kit_sha: "1642917fa0c36e14e67395794e51678f3190bccc"
-synced_kit_hash: "8fa7d3215dea33db8695f63ce924b74d4d7d8c0cf7c8e14ddee00adf797c8a40"
-synced_at: "2026-11-12T01:23:34.045505+00:00"
+synced_kit_sha: "fdd91759c4a4fbe73424c432d251a77ff4e34285"
+synced_kit_hash: "b780114dcab427777a4b7885fd71a18ecc54c24f1a80be7436b737d1a4b4f2d2"
+synced_at: "2026-12-08T13:49:42.757447+00:00"
 
 files:
   - path: .claude/CLAUDE-FACTORY.md

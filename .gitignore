@@ -33,3 +33,6 @@ Thumbs.db
 
 # spaCy models (large, installed at runtime)
 en_core_web_lg*/
+
+# Added by the OgenticAI factory kit sync (agent-factory)
+.claude/worktrees/
