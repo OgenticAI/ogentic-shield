@@ -4,9 +4,9 @@
 manifest_version: 1
 factory_source: "https://github.com/OgenticAI/agent-factory"
 
-synced_kit_sha: "fdd91759c4a4fbe73424c432d251a77ff4e34285"
-synced_kit_hash: "b780114dcab427777a4b7885fd71a18ecc54c24f1a80be7436b737d1a4b4f2d2"
-synced_at: "2026-12-08T13:49:42.757447+00:00"
+synced_kit_sha: "9fbb557c908f0130d6611e5deee4e33e648a3a7a"
+synced_kit_hash: "dc40fbfcae1f1a6ba1ae236ee738e5642fef1d6e1d27e6a05f34ab24e8c50e2d"
+synced_at: "2026-12-17T10:19:02.132085+00:00"
 
 files:
   - path: .claude/CLAUDE-FACTORY.md
@@ -98,9 +98,9 @@ files:
   - path: .claude/skills/project-planner/SKILL.md
     content_sha256: 5121a9e93d264042ce7caccbfe46214a9d089115b7e804e5376c13f9f17b1d87
   - path: .claude/skills/repo-bootstrap/SKILL.md
-    content_sha256: 62a2991eeb740ea83eef28e912e1c269f818a69e5ecfcef92c8694d5e1e73859
+    content_sha256: 67fbfd2948caaac41505d4f356149ed9c0253f01ca60eb74011e18a11e4a4b3a
   - path: .claude/skills/repo-create/SKILL.md
-    content_sha256: e39f5109e84a1bd692f77d8fac0c1d8fd34cba8427c5382cd451935ceee73637
+    content_sha256: da50a11081bdb1df1a07c419b00f13971e08ef9d72f3dafee1b5417da9e31b54
   - path: .claude/skills/setup-check/SKILL.md
     content_sha256: 97c8509dc6c98088c714f0d7f8bdce785047680824b785a4ea4a826373796d79
 
